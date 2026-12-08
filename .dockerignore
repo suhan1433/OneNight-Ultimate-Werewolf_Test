@@ -10,3 +10,5 @@ npm-debug.log*
 
 gomoku/build
 gomoku/artifacts
+
+**/.next

@@ -61,6 +61,8 @@ COPY rummikub rummikub
 COPY deception deception
 COPY secret_hitler secret_hitler
 COPY gomoku gomoku
+COPY devilsplan devilsplan
+RUN npm --prefix devilsplan ci --include=dev
 COPY game-selector game-selector
 COPY game-audio game-audio
 # Shared game-switch runtime and type declarations are required by game servers.

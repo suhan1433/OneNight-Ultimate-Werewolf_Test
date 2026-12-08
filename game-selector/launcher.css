@@ -350,3 +350,5 @@ html:not(.is-ready) :is(.card-info, .spotlight-footer) { display: none; }
   .game-card:hover, .game-card:focus-within, .card-main:hover :is(.art, .rocket, .ship, .tiles, .sword, .mist), .button.primary:hover, .spotlight-play:hover { transform: none; }
 }
 @media (forced-colors: active) { .game-card, .spotlight, .button, .mood-filters button, .game-dialog { border: 1px solid CanvasText; } }
+
+.chamber-art { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 65% 53%; }
